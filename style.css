@@ -89,3 +89,10 @@ footer p {
   border-top: 2px solid #555;
   padding-top: 8px;
 }
+
+
+/* Team photos: taller, and keep the top (faces) visible */
+.team img {
+  height: 220px;
+  object-position: top;
+}
